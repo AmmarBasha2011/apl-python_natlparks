@@ -1,0 +1,20 @@
+{
+  "name": "python_natlparks",
+  "package": "python-natlparks",
+  "version": "1.0.0",
+  "title": "مكتبة python_natlparks — مكتبة natlparks للغة APL للغة APL",
+  "description": "مكتبة natlparks للغة APL. كلمات عربية للغة APL تلف حزمة natlparks.",
+  "entry": "python_natlparks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-natlparks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_natlparks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_natlparks"
+}
